@@ -1,0 +1,54 @@
+{
+    "name": "OculusTouchSpeedometer",
+    "maps": [
+        {
+            "name": "Speedometer",
+            "id": "46e77162-9964-4088-b285-855f4d8df9e7",
+            "actions": [
+                {
+                    "name": "LeftOculusTouchSpeedometer",
+                    "type": "Value",
+                    "id": "7593df3e-e6c9-48d2-8690-722cf55b7e88",
+                    "expectedControlType": "Vector3",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "RightOculusTouchSpeedometer",
+                    "type": "Value",
+                    "id": "021bca54-ad00-457d-baf9-8c5da6a13d33",
+                    "expectedControlType": "Vector3",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "d8026baa-023c-4a8b-aa82-c323d2387943",
+                    "path": "<OculusTouchController>{LeftHand}/deviceVelocity",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "LeftOculusTouchSpeedometer",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "d0334a51-fdbf-4f0d-ba0f-16f8cdb60d3a",
+                    "path": "<OculusTouchController>{RightHand}/deviceVelocity",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightOculusTouchSpeedometer",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
